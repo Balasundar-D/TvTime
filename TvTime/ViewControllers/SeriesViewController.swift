@@ -51,7 +51,7 @@ class SeriesViewController : UIViewController {
 }
 extension SeriesViewController : UITableViewDelegate , UITableViewDataSource {
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        return 6;
+        return 5;
     }
     
     func numberOfSections(in tableView: UITableView) -> Int {
@@ -85,14 +85,14 @@ extension SeriesViewController : UITableViewDelegate , UITableViewDataSource {
            
         case 2:
             return VideoCellRegistration()
-        case 3:
-            return cellRegistration()
         case 4:
+            return cellRegistration()
+        case 3:
             guard let cell = tableView.dequeueReusableCell(withIdentifier: SearchViewCell.identifier, for: indexPath)as? SearchViewCell
             else{
                 return UITableViewCell()
             }
-            
+            cell.configure(with: db.getShow(), controller: self.navigationController ?? UINavigationController(), tableView: UITableView())
             return cell;
         default:
             return UITableViewCell()
@@ -100,6 +100,9 @@ extension SeriesViewController : UITableViewDelegate , UITableViewDataSource {
         
     }
     func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
+        if(indexPath.row == 3){
+            return 110
+        }
         return UITableView.automaticDimension
     }
     
@@ -118,6 +121,8 @@ extension SeriesViewController : UITableViewDelegate , UITableViewDataSource {
         
         
     }
+    
+    
     
     func cellRegistration() -> UITableViewCell
     {

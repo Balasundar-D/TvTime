@@ -17,6 +17,7 @@ class CommentListController : UICollectionViewController
     let comments : [Comment] = Comment.sampleDate
     var dataSource : DataSource?
     init(){
+        
         let layout = UICollectionViewCompositionalLayout { _, _ in
             let itemSize = NSCollectionLayoutSize(widthDimension: .fractionalWidth(1.0),heightDimension: .absolute(100))
             let item = NSCollectionLayoutItem(layoutSize: itemSize)
@@ -29,6 +30,7 @@ class CommentListController : UICollectionViewController
     
     override func viewDidLoad()
     {
+       
         collectionView.register(CommentCell.self, forCellWithReuseIdentifier: CommentCell.identifier)
         configureDataSource()
         updateSnapshot()

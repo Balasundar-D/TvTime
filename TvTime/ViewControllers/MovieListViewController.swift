@@ -13,7 +13,7 @@ class MovieListViewController: UICollectionViewController  {
     var dataSource: DataSource?
     var movieDecoderInstance = MovieJsonDecoder.instance
     var shows : [Show] = []
-    var search = SearchModel.instance
+    
     var movies : [Show] = []//Show.sampleData
     var db : DBManager = DBManager.instance
     var watchLaterFlag : Bool = false
@@ -32,7 +32,7 @@ class MovieListViewController: UICollectionViewController  {
     {
         let layout = UICollectionViewCompositionalLayout.list(using: UICollectionLayoutListConfiguration(appearance: .insetGrouped))
         super.init(collectionViewLayout: layout)
-        
+        print("inside init")
     }
     
     required init?(coder: NSCoder) {
@@ -40,7 +40,7 @@ class MovieListViewController: UICollectionViewController  {
     }
    
     override func viewDidLoad() {
-        
+        print("inside view did load")
         super.viewDidLoad()
         navigationItem.rightBarButtonItems = [
             UIBarButtonItem(image: UIImage(systemName: "plus.circle.fill"), style: .done, target: self, action: #selector(navAddButton))]
@@ -58,6 +58,7 @@ class MovieListViewController: UICollectionViewController  {
        
     }
     func configureView() {
+       
         let layout =  getLayout()
          collectionView.collectionViewLayout = layout
          collectionView.backgroundColor = UIColor(white: 0.92, alpha: 1.0)
@@ -124,11 +125,10 @@ class MovieListViewController: UICollectionViewController  {
         }
         return layout
     }
+    
 
     override func collectionView(_ collectionView: UICollectionView, shouldSelectItemAt indexPath: IndexPath) -> Bool {
-        let id = shows[indexPath.item].id
-        print(indexPath.section)
-        print(indexPath.row)
+       
         var showw : Show
         
         if(indexPath.section == 0){
@@ -149,7 +149,9 @@ class MovieListViewController: UICollectionViewController  {
     }
    
     override func viewIsAppearing(_ animated: Bool) {
+       
         shows = db.getWatchListMovies()
+        print(shows.count)
         if(shows.count > 0){
             view = collectionView
             configureView()
@@ -212,7 +214,7 @@ class MovieListViewController: UICollectionViewController  {
         print(temp)
         let index = shows.indexOfShow(withId: id)
         shows.remove(at: index)
-        
+        view.reloadInputViews()
     }
     func addToWatchLater(withId id : Show.ID){
         let temp = db.changeStatus(movieId: id, userId: "101", status: Status.WatchLater.name)
@@ -238,6 +240,8 @@ class MovieListViewController: UICollectionViewController  {
     @objc func didCancelAdd(_ sender: UIBarButtonItem) {
         dismiss(animated: true)
     }
-    
+    override func viewDidAppear(_ animated: Bool) {
+        shows = db.getWatchListMovies()
+    }
 
 }

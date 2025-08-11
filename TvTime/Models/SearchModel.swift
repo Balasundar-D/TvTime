@@ -9,14 +9,17 @@ import Foundation
 
 class SearchModel{
     var db : DBManager = DBManager.instance
-    static let instance = SearchModel()
+  
     var shows : [Show] = [];
     let movieDecoderInstance = MovieJsonDecoder.instance
    
     init() {
+        
         self.shows.append(contentsOf: movieDecoderInstance.loadMovies(name : "movieList") ?? [])
         self.shows.append(contentsOf: movieDecoderInstance.loadMovies(name : "seriesList") ?? [])
-       
+        for show in shows{
+            db.addToList(show: show, createdBy: "")
+        }
     }
     
     func getShows(str : String) -> [Show]{

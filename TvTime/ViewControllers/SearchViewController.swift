@@ -17,7 +17,7 @@ class SearchViewController: UITableViewController, UISearchControllerDelegate, U
     var toggleBar : Bool = true
     var text : String = ""
     var shows : [Show] = []
-    var searchModel = SearchModel.instance
+   
     let searchController = {
         let searchController = UISearchController()
         searchController.isActive = true

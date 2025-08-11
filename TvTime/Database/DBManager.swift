@@ -9,8 +9,11 @@ import Foundation
 import SQLite3
 
 class DBManager{
+    
+    let movieDecoderInstance = MovieJsonDecoder.instance
     init(){
         db = openDatabase()
+        setupDatabase()
     }
     func startSetUp() {
         createUserTable()
@@ -19,6 +22,17 @@ class DBManager{
         createWatchListTable()
     }
     
+    func setupDatabase(){
+        var shows : [Show] = [];
+       shows.append(contentsOf: movieDecoderInstance.loadMovies(name : "movieList") ?? [])
+       shows.append(contentsOf: movieDecoderInstance.loadMovies(name : "seriesList") ?? [])
+        for show in shows
+        {
+            addToList(show: show, createdBy: nil)
+        }
+        
+       
+    }
     static let instance = DBManager()
     let dataPath : String = "MyDataBase"
     var db : OpaquePointer?

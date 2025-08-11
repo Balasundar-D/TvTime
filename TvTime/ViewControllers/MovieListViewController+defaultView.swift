@@ -67,5 +67,6 @@ extension MovieListViewController{
         self.updateSnapshot()
         navigationController?.pushViewController(viewController, animated: true)
         self.shows = db.getWatchListMovies()
+        collectionView.reloadData()
     }
 }
