@@ -1,0 +1,104 @@
+[
+  {
+    "seriesId": "uuid-001",
+    "episodeId": "uuid-001-ep01",
+    "name": "Magic Xylophone",
+    "releaseDate": "2018-10-01T00:00:00Z",
+    "description": "Bluey and Bingo discover a magic xylophone that can freeze their dad in place.",
+    "duration" : 23,
+    "profileImage": "https://numeralpaint.com/wp-content/uploads/2024/04/Bluey-Magic-Xylophone.jpg",
+    "rating": 9.5
+  },
+  {
+    "seriesId": "uuid-001",
+    "episodeId": "uuid-001-ep02",
+    "name": "Hospital",
+    "releaseDate": "2018-10-08T00:00:00Z",
+    "description": "Bluey plays doctor with her dad as the patient and learns about caring and empathy.",
+    "duration" : 23,
+    "profileImage": "https://numeralpaint.com/wp-content/uploads/2024/04/Bluey-Hospital.jpg",
+    "rating": 9.2
+  },
+  {
+    "seriesId": "uuid-001",
+    "episodeId": "uuid-001-ep03",
+    "name": "Keepy Uppy",
+    "releaseDate": "2018-10-15T00:00:00Z",
+    "description": "Bluey and Bingo play a game keeping a balloon up in the air while learning teamwork.",
+    "duration" : 23,
+    "profileImage": "https://numeralpaint.com/wp-content/uploads/2024/04/Bluey-Keepy-Uppy.jpg",
+    "rating": 9.1
+  },
+  {
+    "seriesId": "uuid-001",
+    "episodeId": "uuid-001-ep04",
+    "name": "Daddy Robot",
+    "releaseDate": "2018-10-22T00:00:00Z",
+    "description": "Bluey and Bingo program Dad to be a robot, leading to funny and heartwarming moments.",
+    "duration" : 23,
+    "profileImage": "https://numeralpaint.com/wp-content/uploads/2024/04/Bluey-Daddy-Robot.jpg",
+    "rating": 9.4
+  },
+  {
+    "seriesId": "uuid-001",
+    "episodeId": "uuid-001-ep05",
+    "name": "Shadowlands",
+    "releaseDate": "2018-10-29T00:00:00Z",
+    "description": "Bluey and Bingo navigate the rules of a game where they must stay in the shadows.",
+    "duration" : 23,
+    "profileImage": "https://numeralpaint.com/wp-content/uploads/2024/04/Bluey-Shadowlands.jpg",
+    "rating": 9.3
+  },
+
+  {
+    "seriesId": "uuid-kfpla-001",
+    "episodeId": "uuid-kfpla-001-ep01",
+    "name": "Scorpion’s Sting",
+    "releaseDate": "2011-06-07T00:00:00Z",
+    "description": "Po and the Furious Five face a deadly scorpion in the Valley of Peace.",
+    "duration" : 23,
+    "profileImage": "https://media.themoviedb.org/t/p/w500/kfpla-ep1.jpg",
+    "rating": 8.2
+  },
+  {
+    "seriesId": "uuid-kfpla-001",
+    "episodeId": "uuid-kfpla-001-ep02",
+    "name": "The Dragon Show",
+    "releaseDate": "2011-06-14T00:00:00Z",
+    "description": "Po hosts a martial arts talent show with surprising contestants.",
+    "duration" : 23,
+    "profileImage": "https://media.themoviedb.org/t/p/w500/kfpla-ep2.jpg",
+    "rating": 7.9
+  },
+  {
+    "seriesId": "uuid-kfpla-001",
+    "episodeId": "uuid-kfpla-001-ep03",
+    "name": "Challenge of the Master",
+    "releaseDate": "2011-06-21T00:00:00Z",
+    "description": "Po faces a challenge to prove his skills to the Furious Five.",
+    "duration" : 23,
+    "profileImage": "https://media.themoviedb.org/t/p/w500/kfpla-ep3.jpg",
+    "rating": 8.0
+  },
+  {
+    "seriesId": "uuid-kfpla-001",
+    "episodeId": "uuid-kfpla-001-ep04",
+    "name": "Master and the Panda",
+    "releaseDate": "2011-06-28T00:00:00Z",
+    "description": "Po learns important lessons from his master in this heartfelt episode.",
+    "duration" : 23,
+    "profileImage": "https://media.themoviedb.org/t/p/w500/kfpla-ep4.jpg",
+    "rating": 8.3
+  },
+  {
+    "seriesId": "uuid-kfpla-001",
+    "episodeId": "uuid-kfpla-001-ep05",
+    "name": "Secrets of the Furious Five",
+    "releaseDate": "2011-07-05T00:00:00Z",
+    "description": "The Furious Five share their backstories and unique skills with Po.",
+    "duration" : 23,
+    "profileImage": "https://media.themoviedb.org/t/p/w500/kfpla-ep5.jpg",
+    "rating": 8.1
+  }
+]
+
